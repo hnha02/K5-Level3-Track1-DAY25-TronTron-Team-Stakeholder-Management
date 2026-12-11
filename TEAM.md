@@ -21,6 +21,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
 | Antigravity (AI assistant) | Gợi ý cấu trúc phân công nhóm, thống nhất bối cảnh dự án PolicyMate AI và soạn nháp CP1 (ma trận & chiến lược stakeholder) | Thành viên rà soát lại toàn bộ vai trò stakeholder, cơ sở xếp trục ảnh hưởng/quan tâm, hành động cụ thể và đối chiếu theo tiêu chí `RUBRIC.md` |
+| Copilot (AI assistant) | Hỗ trợ hoàn thiện bản nháp CP2, pitch cá nhân của Hoàng Minh Diệp và RACI; tính trung bình CP4 từ điểm các thành viên cung cấp | Đối chiếu bối cảnh với `README.md` và CP1; không đưa số liệu hiệu quả chưa đo thành sự thật, ghi rõ phân vai RACI là đề xuất để nhóm xác nhận |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
@@ -34,9 +35,9 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 
 ### HoangMinhDiep-2A202603764
 
-- Công việc đã làm và phần bài phụ trách: CP2 · Pitch và RACI (`report/team/02-pitch-raci.md`)
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: [điền]
-- Điều đã học hoặc cách áp dụng vào dự án: [điền]
+- Công việc đã làm và phần bài phụ trách: CP2 · Pitch và RACI (`report/team/02-pitch-raci.md`) — xây dựng đề xuất pilot 6 tuần có điều kiện, kế hoạch đo hiệu quả thay vì khẳng định số liệu chưa có, phản biện về câu trả lời sai và bảng RACI.
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `report/team/02-pitch-raci.md`; pitch cá nhân cho chuyên viên HR tại `report/working/02-pitch-ca-nhan.md`.
+- Điều đã học hoặc cách áp dụng vào dự án: Pitch nên nêu quyết định cần xin ngay từ đầu và phân biệt dữ liệu đã có với cách đo sẽ thực hiện. Trong RACI, team chịu trách nhiệm thực thi và tạm dừng; COO chỉ là A cho quyết định dùng chính thức thuộc thẩm quyền.
 
 ### PhungThiNhai-2A202603725
 
