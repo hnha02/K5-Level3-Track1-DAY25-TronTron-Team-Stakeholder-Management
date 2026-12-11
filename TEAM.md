@@ -22,6 +22,7 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 | --- | --- | --- |
 | Antigravity (AI assistant) | Gợi ý cấu trúc phân công nhóm, thống nhất bối cảnh dự án PolicyMate AI và soạn nháp CP1 (ma trận & chiến lược stakeholder) | Thành viên rà soát lại toàn bộ vai trò stakeholder, cơ sở xếp trục ảnh hưởng/quan tâm, hành động cụ thể và đối chiếu theo tiêu chí `RUBRIC.md` |
 | Copilot (AI assistant) | Hỗ trợ hoàn thiện bản nháp CP2, pitch cá nhân của Hoàng Minh Diệp và RACI; tính trung bình CP4 từ điểm các thành viên cung cấp | Đối chiếu bối cảnh với `README.md` và CP1; không đưa số liệu hiệu quả chưa đo thành sự thật, ghi rõ phân vai RACI là đề xuất để nhóm xác nhận |
+| Claude Code (AI assistant) | Hỗ trợ soạn nháp CP4 (phân tích chỗ lệch, kế hoạch 30 ngày, năng lực và vị trí cần hỗ trợ) và mục đóng góp của Trần Thị Hà Anh | Tính lại trung bình và khoảng thấp–cao từ phiếu điểm; đối chiếu người phụ trách với RACI ở CP2 và mối lo stakeholder ở CP1; trưởng nhóm rà lại lý do chênh điểm cho đúng với trao đổi của nhóm |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
@@ -47,6 +48,6 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 
 ### TranThiHaAnh-2A202603887
 
-- Công việc đã làm và phần bài phụ trách: CP4 · Team Health & Growth Plan (`report/team/04-team-health-growth.md`)
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: [điền]
-- Điều đã học hoặc cách áp dụng vào dự án: [điền]
+- Công việc đã làm và phần bài phụ trách: CP4 · Team Health & Growth Plan (`report/team/04-team-health-growth.md`) — tổng hợp điểm 4 thành viên, phân tích chỗ lệch (chất lượng AI và tinh thần team), chốt 3 việc trong 30 ngày có người phụ trách và dấu hiệu hoàn thành, chọn năng lực Governance cần nâng và vị trí đầu mối nội dung HR. Là trưởng nhóm: lập repo, chia việc theo checkpoint và rà bài chung.
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit: `report/team/04-team-health-growth.md`, điểm cá nhân trong `report/working/04-diem-ca-nhan.md`, `TEAM.md`.
+- Điều đã học hoặc cách áp dụng vào dự án: Điểm trung bình giống nhau (3,75) có thể che mất chỗ cả nhóm không đồng ý; phải nhìn khoảng thấp–cao và hỏi lý do. Mỗi việc cải thiện cần dấu hiệu hoàn thành kiểm tra được sau 30 ngày, ví dụ bộ 50 câu được HR xác nhận, thay vì chỉ ghi "nâng chất lượng".
