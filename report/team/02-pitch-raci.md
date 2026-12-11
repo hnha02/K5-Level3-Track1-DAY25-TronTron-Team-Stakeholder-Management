@@ -25,7 +25,7 @@ Phân vai nội bộ dưới đây là đề xuất dựa trên vai trò nhóm t
 | Công việc / quyết định | R | A | C | I |
 | --- | --- | --- | --- | --- |
 | Xin COO duyệt phạm vi pilot, chỉ số và ngưỡng dừng | Hoàng Minh Diệp | COO | Trần Thị Hà Anh, Trưởng phòng HR, IT, ATTT/Pháp chế | Nhân viên pilot |
-| Duyệt tài liệu nguồn và bộ câu hỏi kiểm thử | Phạm Thị Hồng Ngọc, Phùng Thị Nhài | Hoàng Minh Diệp | Chuyên viên HR, ATTT/Pháp chế | Trần Thị Hà Anh |
+| Chuẩn bị tài liệu nguồn và bộ câu hỏi kiểm thử, trình HR xác nhận | Phạm Thị Hồng Ngọc, Phùng Thị Nhài | Hoàng Minh Diệp | Chuyên viên HR, ATTT/Pháp chế | Trần Thị Hà Anh |
 | Theo dõi chỉ số và tổng hợp kết quả pilot | Hoàng Minh Diệp, Phùng Thị Nhài | Trần Thị Hà Anh | Chuyên viên HR, IT | COO, nhân viên pilot |
 | Tạm dừng hệ thống khi có lỗi nghiêm trọng hoặc sự cố dữ liệu | Phùng Thị Nhài | Trần Thị Hà Anh | IT, ATTT/Pháp chế, Trưởng phòng HR | COO, chuyên viên HR, nhân viên pilot |
 | Xin quyết định dùng chính thức sau pilot | Trần Thị Hà Anh | COO | Trưởng phòng HR, IT, ATTT/Pháp chế | Nhóm dự án, nhân viên pilot |
