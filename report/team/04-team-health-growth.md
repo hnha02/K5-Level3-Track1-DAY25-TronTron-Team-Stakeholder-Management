@@ -6,12 +6,12 @@
 
 | Khía cạnh | Điểm trung bình | Thấp – cao | Ghi chú / bằng chứng |
 | --- | --- | --- | --- |
-| Chất lượng AI | [điền] | [điền] | [điền] |
-| Tiến độ | [điền] | [điền] | [điền] |
-| Tinh thần team | [điền] | [điền] | [điền] |
-| Tốc độ ra sản phẩm | [điền] | [điền] | [điền] |
+| Chất lượng AI | 3,75 | 3–5 | Trung bình từ điểm tự đánh giá của 4 thành viên. |
+| Tiến độ | 3,75 | 3–4 | Trung bình từ điểm tự đánh giá của 4 thành viên. |
+| Tinh thần team | 3,75 | 3–5 | Trung bình từ điểm tự đánh giá của 4 thành viên. |
+| Tốc độ ra sản phẩm | 4,00 | 3–5 | Trung bình từ điểm tự đánh giá của 4 thành viên. |
 
-**Chỗ điểm lệch nhiều nhất và điều nhóm rút ra:** [điền]
+**Chỗ điểm lệch nhiều nhất và điều nhóm rút ra:** Chất lượng AI, tinh thần team và tốc độ ra sản phẩm cùng có khoảng cách lớn nhất (2 điểm, từ 3 đến 5). Nhóm cần trao đổi để hiểu lý do khác biệt trước khi chốt ưu tiên cải thiện.
 
 ## Kế hoạch 30 ngày
 
